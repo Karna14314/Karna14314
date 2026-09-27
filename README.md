@@ -66,7 +66,7 @@ A production-ready offline PDF toolkit built for Android.
 
 **Highlights**
 
-- ⭐ 350+ GitHub Stars
+- ⭐ 600+ GitHub Stars
 - 📱 Published on Google Play
 - 👥 Thousands of users
 - 🎥 Featured by HowToMen
@@ -211,7 +211,7 @@ Current public apps include:
 
 # 🏅 Highlights
 
-- ⭐ 350+ GitHub Stars
+- ⭐ 600+ GitHub Stars
 - 📱 Multiple Production Android Apps
 - 🚀 Founder of Karna Digital
 - 🤖 Android + AI Developer
